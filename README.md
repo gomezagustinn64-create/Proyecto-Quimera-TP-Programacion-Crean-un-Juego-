@@ -1,13 +1,13 @@
-🎮 Mi Primer RPG – TP Proyecto de Juego
+# 🎮 Mi Primer RPG – TP Proyecto de Juego
 
-Nombre del Proyecto: Proyecto Quimera
+**Nombre del Proyecto: Proyecto Quimera**
 
-📝 Descripción
+# 📝 Descripción
 
 Siempre quise probar hacer un juego, así que poco a poco me decidí con la idea de crear un RPG.
 Este proyecto incluye todo el arte y dibujos que pude agregar hasta ahora, aunque no incluye audios, ya que no me alcanzó el tiempo para implementarlos.
 
-📖 Historia
+# 📖 Historia
 
 La historia sigue a Lenard y Pika, dos exterminadores de la compañía Exterminadores de Abominaciones.
 Son enviados en una misión para investigar el misterio de la desaparición de un chico con cabeza de foco.
@@ -20,13 +20,13 @@ Explorar y recolectar información.
 
 Descubrir el secreto detrás de la desaparición.
 
-🎮 Controles
+# 🎮 Controles
 
 Movimiento: W, A, S, D o las flechas del teclado (a tu preferencia).
 
 Interacción: Z (para hablar con NPCs o usar algunos ítems).
 
-⚙️ Mecánicas
+# ⚙️ Mecánicas
 
 Todos los spawns de personajes y objetos fueron colocados manualmente.
 
@@ -34,7 +34,7 @@ Mecánica principal: interactuar con NPCs y objetos.
 
 Objetivo: explorar y hablar con los personajes para avanzar en la historia.
 
-📌 Estado actual
+# 📌 Estado actual
 
 Arte y dibujos incluidos.
 
@@ -42,7 +42,7 @@ Mecánica básica de movimiento e interacción implementada.
 
 Sin audio por el momento.
 
-🚀 Futuras mejoras
+# 🚀 Futuras mejoras
 
 Si continúo con el desarrollo del juego, planeo agregar:
 
@@ -52,7 +52,7 @@ Si continúo con el desarrollo del juego, planeo agregar:
 
 🗺️ Más mapas y objetos interactivos.
 
-💻 Instalación
+# 💻 Instalación
 
 Clonar el repositorio:
 
@@ -68,7 +68,7 @@ Abrir el proyecto con tu IDE o motor de desarrollo (por ejemplo, Unity, Godot, e
 
 Ejecutar el juego siguiendo las instrucciones de tu motor.
 
-▶️ Ejecución
+# ▶️ Ejecución
 
 Abrir el archivo principal del juego (main o equivalente según el motor).
 
